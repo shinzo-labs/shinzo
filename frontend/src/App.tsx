@@ -22,6 +22,7 @@ import { SpansPage } from './pages/SpansPage'
 import { MetricsPage } from './pages/MetricsPage'
 import { ResourcesPage } from './pages/ResourcesPage'
 import { SettingsPage } from './pages/SettingsPage'
+import { ServerAnalyticsPage } from './pages/ServerAnalyticsPage'
 
 // Spotlight pages
 import { SpotlightApiKeysPage } from './pages/spotlight/SpotlightApiKeysPage'
@@ -120,6 +121,11 @@ function App() {
                   <AppRoute protected requireOnboarding>
                     <SpotlightGettingStartedPage />
                   </AppRoute>
+                } />
+                <Route path="/server-analytics" element={
+                  <ProtectedRoute>
+                    <ServerAnalyticsPage />
+                  </ProtectedRoute>
                 } />
 
                 {/* Default redirect */}
